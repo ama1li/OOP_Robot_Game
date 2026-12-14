@@ -1,0 +1,10 @@
+up i
+down k
+left j
+right m
+ability u
+view v
+end e
+menu q
+save p
+load l
