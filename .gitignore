@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+Debug/
+Release/
+x64/
+x86/
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.tlog
+*.log
+
+# Windows files
+*Zone.Identifier*
+Thumbs.db
+Desktop.ini
+
+# Game saves
+save.txt
+save.txt.tmp
